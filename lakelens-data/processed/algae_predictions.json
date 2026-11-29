@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:30:10.202174+00:00",
+  "generated_at": "2026-11-29T20:54:23.052352+00:00",
   "description": "Experimental prediction of elevated satellite-derived cyanobacteria indicator at the next weekly observation. Not a toxin measurement or swimming safety determination.",
   "lakes": {
     "lew": {
@@ -24,13 +24,10 @@
     },
     "rr": {
       "name": "Ray Roberts",
-      "status": "experimental",
+      "status": "stale",
       "last_observation": "2026-11-14",
-      "forecast_date": "2026-11-21",
-      "probability_elevated": 0.314,
-      "predicted_elevated": false,
-      "indicator": "next_7d_detected_mean_above_100k",
-      "model": "RF with weather"
+      "age_days": 15,
+      "reason": "Latest usable satellite data is over 14 days old"
     },
     "tex": {
       "name": "Texoma",
