@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:54:23.052352+00:00",
+  "generated_at": "2026-12-01T02:55:18.133195+00:00",
   "description": "Experimental prediction of elevated satellite-derived cyanobacteria indicator at the next weekly observation. Not a toxin measurement or swimming safety determination.",
   "lakes": {
     "lew": {
@@ -26,7 +26,7 @@
       "name": "Ray Roberts",
       "status": "stale",
       "last_observation": "2026-11-14",
-      "age_days": 15,
+      "age_days": 17,
       "reason": "Latest usable satellite data is over 14 days old"
     },
     "tex": {
