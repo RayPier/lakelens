@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T11:11:34.498528+00:00",
+  "generated_at": "2026-12-03T15:13:54.240910+00:00",
   "description": "Experimental prediction of elevated satellite-derived cyanobacteria indicator at the next weekly observation. Not a toxin measurement or swimming safety determination.",
   "lakes": {
     "lew": {
       "name": "Lewisville",
       "status": "experimental",
-      "last_observation": "2026-11-21",
-      "forecast_date": "2026-11-28",
-      "probability_elevated": 0.883,
+      "last_observation": "2026-11-28",
+      "forecast_date": "2026-12-05",
+      "probability_elevated": 0.868,
       "predicted_elevated": true,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
@@ -15,27 +15,30 @@
     "grp": {
       "name": "Grapevine",
       "status": "experimental",
-      "last_observation": "2026-11-21",
-      "forecast_date": "2026-11-28",
-      "probability_elevated": 0.338,
+      "last_observation": "2026-11-28",
+      "forecast_date": "2026-12-05",
+      "probability_elevated": 0.31,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
     },
     "rr": {
       "name": "Ray Roberts",
-      "status": "stale",
-      "last_observation": "2026-11-14",
-      "age_days": 18,
-      "reason": "Latest usable satellite data is over 14 days old"
+      "status": "experimental",
+      "last_observation": "2026-11-28",
+      "forecast_date": "2026-12-05",
+      "probability_elevated": 0.111,
+      "predicted_elevated": false,
+      "indicator": "next_7d_detected_mean_above_100k",
+      "model": "RF with weather"
     },
     "tex": {
       "name": "Texoma",
       "status": "experimental",
-      "last_observation": "2026-11-21",
-      "forecast_date": "2026-11-28",
-      "probability_elevated": 0.774,
-      "predicted_elevated": true,
+      "last_observation": "2026-11-28",
+      "forecast_date": "2026-12-05",
+      "probability_elevated": 0.343,
+      "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
     }
