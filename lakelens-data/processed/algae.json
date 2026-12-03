@@ -1,6 +1,6 @@
 {
   "source": "EPA CyAN weekly cyanobacteria (Sentinel-3 OLCI, 300 m), area-weighted lake average",
-  "generated": "2026-12-02T09:09:21+00:00",
+  "generated": "2026-12-03T13:35:30+00:00",
   "thresholds_cells_ml": {
     "low_below": 20000,
     "high_above": 100000
@@ -9,22 +9,22 @@
     "lew": {
       "name": "Lewisville",
       "category": "low",
-      "mean_cells_ml": 17868,
-      "max_cells_ml": 398107,
-      "image_date": "2026-12-01",
+      "mean_cells_ml": 6731,
+      "max_cells_ml": 151356,
+      "image_date": "2026-12-02",
       "points": 73,
       "area_km2": 76,
-      "detected_area_pct": 5
+      "detected_area_pct": 11
     },
     "grp": {
       "name": "Grapevine",
-      "category": "medium",
-      "mean_cells_ml": 21070,
-      "max_cells_ml": 155597,
-      "image_date": "2026-12-01",
+      "category": "low",
+      "mean_cells_ml": 2920,
+      "max_cells_ml": 46132,
+      "image_date": "2026-12-02",
       "points": 20,
       "area_km2": 21,
-      "detected_area_pct": 20
+      "detected_area_pct": 10
     },
     "rr": {
       "name": "Ray Roberts",
@@ -39,9 +39,9 @@
     "tex": {
       "name": "Texoma",
       "category": "low",
-      "mean_cells_ml": 127,
-      "max_cells_ml": 9290,
-      "image_date": "2026-12-01",
+      "mean_cells_ml": 117,
+      "max_cells_ml": 8551,
+      "image_date": "2026-12-02",
       "points": 73,
       "area_km2": 300,
       "detected_area_pct": 1
