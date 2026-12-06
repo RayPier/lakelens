@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:53:24.891964+00:00",
+  "generated_at": "2026-12-06T20:58:07.089975+00:00",
   "description": "Experimental prediction of elevated satellite-derived cyanobacteria indicator at the next weekly observation. Not a toxin measurement or swimming safety determination.",
   "lakes": {
     "lew": {
@@ -7,7 +7,7 @@
       "status": "experimental",
       "last_observation": "2026-11-28",
       "forecast_date": "2026-12-05",
-      "probability_elevated": 0.868,
+      "probability_elevated": 0.865,
       "predicted_elevated": true,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
