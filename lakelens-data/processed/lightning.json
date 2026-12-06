@@ -1,86 +1,86 @@
 {
   "source": "NOAA GOES-19 GLM GLM-L2-LCFA (s3://noaa-goes19)",
-  "generated": "2026-12-06T13:11:00+00:00",
+  "generated": "2026-12-06T21:44:37+00:00",
   "window_min": 30,
   "files": 89,
-  "latest_file_start": "2026-12-06T13:10:20+00:00",
+  "latest_file_start": "2026-12-06T21:44:00+00:00",
   "lakes": {
     "lew": {
       "name": "Lewisville",
-      "nearest_mi": 144.7,
-      "nearest_min_ago": 27.1,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "grp": {
       "name": "Grapevine",
-      "nearest_mi": 146.5,
-      "nearest_min_ago": 29.8,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "rr": {
       "name": "Ray Roberts",
-      "nearest_mi": 154.4,
-      "nearest_min_ago": 27.1,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "lav": {
       "name": "Lavon",
-      "nearest_mi": 115.6,
-      "nearest_min_ago": 27.1,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "jp": {
       "name": "Joe Pool",
-      "nearest_mi": 134.2,
-      "nearest_min_ago": 29.8,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "ben": {
       "name": "Benbrook",
-      "nearest_mi": 159.8,
-      "nearest_min_ago": 29.8,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "tex": {
       "name": "Texoma",
-      "nearest_mi": 148.1,
-      "nearest_min_ago": 27.1,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "rh": {
       "name": "Ray Hubbard",
-      "nearest_mi": 113.6,
-      "nearest_min_ago": 29.8,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "em": {
       "name": "Eagle Mountain",
-      "nearest_mi": 165.9,
-      "nearest_min_ago": 29.8,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
     },
     "lw": {
       "name": "Lake Worth",
-      "nearest_mi": 161.1,
-      "nearest_min_ago": 29.8,
+      "nearest_mi": null,
+      "nearest_min_ago": null,
       "last_within_10mi_min_ago": null,
       "count_10mi": 0,
       "count_20mi": 0
