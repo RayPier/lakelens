@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T04:52:47.990423+00:00",
+  "generated_at": "2026-12-14T03:57:33.734384+00:00",
   "description": "Experimental prediction of elevated satellite-derived cyanobacteria indicator at the next weekly observation. Not a toxin measurement or swimming safety determination.",
   "lakes": {
     "lew": {
       "name": "Lewisville",
       "status": "experimental",
-      "last_observation": "2026-12-05",
-      "forecast_date": "2026-12-12",
-      "probability_elevated": 0.479,
+      "last_observation": "2026-12-12",
+      "forecast_date": "2026-12-19",
+      "probability_elevated": 0.298,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
@@ -15,9 +15,9 @@
     "grp": {
       "name": "Grapevine",
       "status": "experimental",
-      "last_observation": "2026-12-05",
-      "forecast_date": "2026-12-12",
-      "probability_elevated": 0.272,
+      "last_observation": "2026-12-12",
+      "forecast_date": "2026-12-19",
+      "probability_elevated": 0.342,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
@@ -25,9 +25,9 @@
     "rr": {
       "name": "Ray Roberts",
       "status": "experimental",
-      "last_observation": "2026-12-05",
-      "forecast_date": "2026-12-12",
-      "probability_elevated": 0.113,
+      "last_observation": "2026-12-12",
+      "forecast_date": "2026-12-19",
+      "probability_elevated": 0.209,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
@@ -35,9 +35,9 @@
     "tex": {
       "name": "Texoma",
       "status": "experimental",
-      "last_observation": "2026-12-05",
-      "forecast_date": "2026-12-12",
-      "probability_elevated": 0.119,
+      "last_observation": "2026-12-12",
+      "forecast_date": "2026-12-19",
+      "probability_elevated": 0.135,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
