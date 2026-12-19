@@ -1,6 +1,6 @@
 {
   "source": "EPA CyAN weekly cyanobacteria (Sentinel-3 OLCI, 300 m), area-weighted lake average",
-  "generated": "2026-12-18T16:50:42+00:00",
+  "generated": "2026-12-19T15:57:08+00:00",
   "thresholds_cells_ml": {
     "low_below": 20000,
     "high_above": 100000
@@ -18,13 +18,13 @@
     },
     "grp": {
       "name": "Grapevine",
-      "category": "medium",
-      "mean_cells_ml": 38781,
-      "max_cells_ml": 398107,
-      "image_date": "2026-12-17",
+      "category": "low",
+      "mean_cells_ml": 1093,
+      "max_cells_ml": 13305,
+      "image_date": "2026-12-18",
       "points": 20,
       "area_km2": 21,
-      "detected_area_pct": 35
+      "detected_area_pct": 10
     },
     "rr": {
       "name": "Ray Roberts",
@@ -39,12 +39,12 @@
     "tex": {
       "name": "Texoma",
       "category": "low",
-      "mean_cells_ml": 3735,
+      "mean_cells_ml": 1262,
       "max_cells_ml": 92045,
-      "image_date": "2026-12-17",
+      "image_date": "2026-12-18",
       "points": 73,
       "area_km2": 300,
-      "detected_area_pct": 8
+      "detected_area_pct": 1
     }
   }
 }
