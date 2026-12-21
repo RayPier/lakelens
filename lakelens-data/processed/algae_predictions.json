@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T03:57:33.734384+00:00",
+  "generated_at": "2026-12-21T21:17:10.493050+00:00",
   "description": "Experimental prediction of elevated satellite-derived cyanobacteria indicator at the next weekly observation. Not a toxin measurement or swimming safety determination.",
   "lakes": {
     "lew": {
       "name": "Lewisville",
       "status": "experimental",
-      "last_observation": "2026-12-12",
-      "forecast_date": "2026-12-19",
-      "probability_elevated": 0.298,
+      "last_observation": "2026-12-19",
+      "forecast_date": "2026-12-26",
+      "probability_elevated": 0.219,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
@@ -15,9 +15,9 @@
     "grp": {
       "name": "Grapevine",
       "status": "experimental",
-      "last_observation": "2026-12-12",
-      "forecast_date": "2026-12-19",
-      "probability_elevated": 0.342,
+      "last_observation": "2026-12-19",
+      "forecast_date": "2026-12-26",
+      "probability_elevated": 0.173,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
@@ -35,9 +35,9 @@
     "tex": {
       "name": "Texoma",
       "status": "experimental",
-      "last_observation": "2026-12-12",
-      "forecast_date": "2026-12-19",
-      "probability_elevated": 0.135,
+      "last_observation": "2026-12-19",
+      "forecast_date": "2026-12-26",
+      "probability_elevated": 0.102,
       "predicted_elevated": false,
       "indicator": "next_7d_detected_mean_above_100k",
       "model": "RF with weather"
