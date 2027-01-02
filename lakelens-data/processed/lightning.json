@@ -1,9 +1,9 @@
 {
   "source": "NOAA GOES-19 GLM GLM-L2-LCFA (s3://noaa-goes19)",
-  "generated": "2027-01-02T01:54:11+00:00",
+  "generated": "2027-01-02T08:58:28+00:00",
   "window_min": 30,
-  "files": 89,
-  "latest_file_start": "2027-01-02T01:53:20+00:00",
+  "files": 90,
+  "latest_file_start": "2027-01-02T08:58:00+00:00",
   "lakes": {
     "lew": {
       "name": "Lewisville",
